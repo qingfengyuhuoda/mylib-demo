@@ -9,5 +9,7 @@ def subtract(x, y):
 
 
 def divide(x, y):
-    """Return x divided by y."""
+    """Return x divided by y, guarding against division by zero."""
+    if y == 0:
+        raise ValueError("cannot divide by zero")
     return x / y
